@@ -1,0 +1,20 @@
+# Secrets -- never commit
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+*.log
+
+# The mandatory transcript lives outside the repo (AGENTS.md section 2) and is
+# never committed. Listed defensively in case anyone copies it in.
+log.txt
+
+# runs/decisions.json IS committed on purpose: it's the real per-message trace
+# backing both the README's numbers and the hf/ demo — the repo's evidence, not
+# a throwaway artefact.
