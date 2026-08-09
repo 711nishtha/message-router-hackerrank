@@ -1,0 +1,8 @@
+# Message Notification Router -- runtime dependencies
+#
+# Deliberately small. Similarity ranking for evidence selection is implemented
+# in pure Python (src/textnorm.py) rather than pulling in scikit-learn, because
+# it only ever ranks a few dozen short strings per user.
+google-genai>=1.0.0
+pandas>=2.0.0
+python-dotenv>=1.0.0

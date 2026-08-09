@@ -1,0 +1,22 @@
+REGISTER FIXES
+
+CONFIDENCE CLAMPS
+
+EVIDENCE DROPPED
+
+SEMANTIC RE-ASKS
+msg_041: template T17 asserts 'first_contact_with_sender' but that signal is false for this row
+msg_041: reason cites an unfamiliar/first-contact sender but the sender appears in this user's history -> repaired on re-ask
+msg_009: template T22 asserts 'sender_dismissal_pattern' but that signal is false for this row
+msg_048: template T18 asserts 'any:asks_for_otp,verification_via_link' but that signal is false for this row
+msg_048: reason cites OTP/verification-code but neither asks_for_otp nor verification_via_link is true -> repaired on re-ask
+msg_022: reason cites an unfamiliar/first-contact sender but the sender appears in this user's history -> repaired on re-ask
+msg_050: template T05 asserts 'business_verified' but that signal is false for this row
+msg_050: reason cites a verified business but business_verified is false -> repaired on re-ask
+msg_035: reason describes the message as marketing or promotional but no promotional language was detected in it -> deterministic fallback applied
+msg_076: reason cites OTP/verification-code but neither asks_for_otp nor verification_via_link is true -> repaired on re-ask
+msg_052: reason cites OTP/verification-code but neither asks_for_otp nor verification_via_link is true -> repaired on re-ask
+msg_091: reason cites an unfamiliar/first-contact sender but the sender appears in this user's history -> repaired on re-ask
+msg_029: template T22 asserts 'sender_dismissal_pattern' but that signal is false for this row
+msg_094: template T23 asserts 'any:opted_out_of_promotions,sender_dismissal_pattern' but that signal is false for this row
+msg_094: reason cites opting out but opted_out_of_promotions is false -> repaired on re-ask
